@@ -1,0 +1,14 @@
+[
+  {
+    "nom": "Kiba Lambert",
+    "numero_permis": "A1985",
+    "type_permis": "A",
+    "disponible": true
+  },
+  {
+    "nom": "Loemba pascal",
+    "numero_permis": "B231",
+    "type_permis": "B",
+    "disponible": false
+  }
+]

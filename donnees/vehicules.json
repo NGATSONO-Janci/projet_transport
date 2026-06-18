@@ -1,0 +1,20 @@
+[
+  {
+    "type": "Voiture",
+    "immatriculation": "A1477C",
+    "marque": "Peugeot",
+    "modele": "Q",
+    "capacite": 6,
+    "vitesse_max": 180.0,
+    "etat": "en trajet"
+  },
+  {
+    "type": "Bus",
+    "immatriculation": "B001S",
+    "marque": "Kawazaki",
+    "modele": "s",
+    "capacite": 1,
+    "vitesse_max": 250.0,
+    "etat": "disponible"
+  }
+]

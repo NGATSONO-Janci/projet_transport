@@ -1,0 +1,5 @@
+New-Item .gitignore -ItemType File
+Add-Content .gitignore "__pycache__/"
+Add-Content .gitignore "*.pyc"
+Add-Content .gitignore "donnees/*.json"
+Add-Content .gitignore ".venv/"

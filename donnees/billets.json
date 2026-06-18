@@ -1,0 +1,10 @@
+[
+  {
+    "numero": 1,
+    "trajet_id": 1,
+    "passager_id": 1,
+    "passager_nom": "Alain Mujinga",
+    "prix": 7500.0,
+    "statut": "réservé"
+  }
+]
